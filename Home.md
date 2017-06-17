@@ -1,10 +1,10 @@
 # Welcome to the EliteBGS wiki!
 
-There is nothing here yet but content will be arriving soon<sup>TM</sup>
-
 ## Querying ##
 
 For the public endpoints, the preferred method of querying is to use the query parameters. This section lists all the query parameters for all the public endpoints that are available.
+
+All endpoints support compound querying, i.e. you can put as many parameters as you want in an `AND` logic.
 
 **Warning: The parameters may change, deleted or more parameters may get added until a stable version of this API is released. Please make sure to check this area.**
 
