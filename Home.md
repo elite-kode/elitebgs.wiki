@@ -12,10 +12,15 @@ All endpoints support compound querying, i.e. you can put as many parameters as 
 
 |Query Parameter|Description|
 |---|---|
-|ringtype|Ring type id|
-|system|System id|
-|bodygroup|Body group id|
+|ringtypename|Ring type name|
+|systemname|System name|
+|reservetypename|Reserve Name|
+|ispopulated|Boolean whether system is populated|
+|power|Name of power in influence|
+|bodygroupname|Body group name|
+|bodytypename|Body type name|
 |distancearrival|Distance to arrival in ls|
+|ismainstar|Boolean whether the body is the main star|
 |landable|Boolean whether landable|
 
 Search by name using the following endpoint:
@@ -32,11 +37,11 @@ There are no query parameters yet but you can search by commodity id using the f
 
 |Query Parameter|Description|
 |---|---|
-|allegiance|Allegiance id|
-|government|Government id|
-|state|State id|
+|allegiancename|Allegiance name|
+|governmentname|Government name|
+|statename|State name|
 |playerfaction|Boolean whether player faction|
-|homesystem|Home system id|
+|homesystemname|Home system name|
 
 Search by name using the following endpoint:
 
@@ -46,12 +51,14 @@ Search by name using the following endpoint:
 
 |Query Parameter|Description|
 |---|---|
-|allegiance|Allegiance id|
-|government|Government id|
-|state|State id|
-|primaryeconomy|Primary Economy id|
+|allegiancename|Allegiance name|
+|governmentname|Government name|
+|statename|State name|
+|primaryeconomyname|Primary Economy name|
+|power|Name of power in influence|
+|powerstatename|State of power in influence|
 |permit|Boolean whether permit is required|
-|security|Security id|
+|securityname|Security name|
 
 Search by name using the following endpoint:
 
@@ -62,8 +69,8 @@ Search by name using the following endpoint:
 |Query Parameter|Description|
 |---|---|
 |controllingfaction|Controlling faction id|
-|allegiance|Allegiance id|
-|government|Government id|
+|allegiancename|Allegiance name|
+|governmentname|Government name|
 |planetary|Boolean whether planetary|
 
 Search by name using the following endpoint:
@@ -74,12 +81,14 @@ Search by name using the following endpoint:
 
 |Query Parameter|Description|
 |---|---|
-|allegiance|Allegiance id|
-|government|Government id|
-|state|State id|
-|primaryeconomy|Primary Economy id|
+|allegiancename|Allegiance name|
+|governmentname|Government name|
+|statename|State name|
+|primaryeconomyname|Primary Economy name|
+|power|Name of power in influence|
+|powerstatename|State of power in influence|
 |permit|Boolean whether permit is required|
-|security|Security id|
+|securityname|Security name|
 
 Search by name using the following endpoint:
 
