@@ -12,6 +12,7 @@ All endpoints support compound querying, i.e. you can put as many parameters as 
 
 |Query Parameter|Description|
 |---|---|
+|name|Body name|
 |ringtypename|Ring type name|
 |systemname|System name|
 |reservetypename|Reserve Name|
@@ -37,11 +38,13 @@ There are no query parameters yet but you can search by commodity id using the f
 
 |Query Parameter|Description|
 |---|---|
+|name|Faction name|
 |allegiancename|Allegiance name|
 |governmentname|Government name|
 |statename|State name|
 |playerfaction|Boolean whether player faction|
 |homesystemname|Home system name|
+|power|Name of power in influence|
 
 Search by name using the following endpoint:
 
@@ -51,6 +54,7 @@ Search by name using the following endpoint:
 
 |Query Parameter|Description|
 |---|---|
+|name|System name|
 |allegiancename|Allegiance name|
 |governmentname|Government name|
 |statename|State name|
@@ -68,7 +72,7 @@ Search by name using the following endpoint:
 
 |Query Parameter|Description|
 |---|---|
-|controllingfaction|Controlling faction id|
+|name|Station name|
 |allegiancename|Allegiance name|
 |governmentname|Government name|
 |planetary|Boolean whether planetary|
@@ -81,6 +85,7 @@ Search by name using the following endpoint:
 
 |Query Parameter|Description|
 |---|---|
+|name|System name|
 |allegiancename|Allegiance name|
 |governmentname|Government name|
 |statename|State name|
