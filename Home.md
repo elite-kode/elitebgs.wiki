@@ -6,7 +6,7 @@ For the public endpoints, the preferred method of querying is to use the query p
 
 All endpoints support compound querying, i.e. you can put as many parameters as you want in an `AND` logic.
 
-### `http://elitebgs.kodeblox.com/api/bodies` ###
+### `http://elitebgs.kodeblox.com/api/eddb/v1/bodies` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -26,11 +26,11 @@ All endpoints support compound querying, i.e. you can put as many parameters as 
 |lumoclass|Comma separated luminosity class value|nil|
 |landable|Boolean whether landable|`true`/`false`|
 
-### `http://elitebgs.kodeblox.com/api/commodities` ###
+### `http://elitebgs.kodeblox.com/api/eddb/v1/commodities` ###
 
 There are no query parameters yet but you can search by commodity id using the following endpoint:
 
-`http://elitebgs.kodeblox.com/api/commodities/id/<commodity id>`
+`http://elitebgs.kodeblox.com/api/eddb/v1/commodities/id/<commodity id>`
 
 ### `http://elitebgs.kodeblox.com/api/factions` ###
 
@@ -44,7 +44,7 @@ There are no query parameters yet but you can search by commodity id using the f
 |homesystemname|Home system name|nil|
 |power|Name of power in influence|nil|
 
-### `http://elitebgs.kodeblox.com/api/populatedsystems` ###
+### `http://elitebgs.kodeblox.com/api/eddb/v1/populatedsystems` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -60,7 +60,7 @@ There are no query parameters yet but you can search by commodity id using the f
 |factioname|Name of faction in system|nil|
 |presencetype|Presence type of faction|Optional but does not have any effect if used by itself|
 
-### `http://elitebgs.kodeblox.com/api/stations` ###
+### `http://elitebgs.kodeblox.com/api/eddb/v1/stations` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -81,7 +81,7 @@ There are no query parameters yet but you can search by commodity id using the f
 |power|Comma separated name of power|nil|
 |powerstatename|Comma separated state of power|nil|
 
-### `http://elitebgs.kodeblox.com/api/systems` ###
+### `http://elitebgs.kodeblox.com/api/eddb/v1/systems` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
