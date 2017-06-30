@@ -6,7 +6,7 @@ For the public endpoints, the preferred method of querying is to use the query p
 
 All endpoints support compound querying, i.e. you can put as many parameters as you want in an `AND` logic.
 
-### http://elitebgs.kodeblox.com/api/bodies ###
+### `http://elitebgs.kodeblox.com/api/bodies` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -26,17 +26,13 @@ All endpoints support compound querying, i.e. you can put as many parameters as 
 |lumoclass|Comma separated luminosity class value|nil|
 |landable|Boolean whether landable|`true`/`false`|
 
-Search by name using the following endpoint:
-
-`http://elitebgs.kodeblox.com/api/bodies/name/<name>`
-
-### http://elitebgs.kodeblox.com/api/commodities ###
+### `http://elitebgs.kodeblox.com/api/commodities` ###
 
 There are no query parameters yet but you can search by commodity id using the following endpoint:
 
 `http://elitebgs.kodeblox.com/api/commodities/id/<commodity id>`
 
-### http://elitebgs.kodeblox.com/api/factions ###
+### `http://elitebgs.kodeblox.com/api/factions` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -48,11 +44,7 @@ There are no query parameters yet but you can search by commodity id using the f
 |homesystemname|Home system name|nil|
 |power|Name of power in influence|nil|
 
-Search by name using the following endpoint:
-
-`http://elitebgs.kodeblox.com/api/factions/name/<name>`
-
-### http://elitebgs.kodeblox.com/api/populatedsystems ###
+### `http://elitebgs.kodeblox.com/api/populatedsystems` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -68,11 +60,7 @@ Search by name using the following endpoint:
 |factioname|Name of faction in system|nil|
 |presencetype|Presence type of faction|Optional but does not have any effect if used by itself|
 
-Search by name using the following endpoint:
-
-`http://elitebgs.kodeblox.com/api/populatedsystems/name/<name>`
-
-### http://elitebgs.kodeblox.com/api/stations ###
+### `http://elitebgs.kodeblox.com/api/stations` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -93,11 +81,7 @@ Search by name using the following endpoint:
 |power|Comma separated name of power|nil|
 |powerstatename|Comma separated state of power|nil|
 
-Search by name using the following endpoint:
-
-`http://elitebgs.kodeblox.com/api/stations/name/<name>`
-
-### http://elitebgs.kodeblox.com/api/systems ###
+### `http://elitebgs.kodeblox.com/api/systems` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
@@ -110,7 +94,3 @@ Search by name using the following endpoint:
 |powerstatename|Comma separated state of power|nil|
 |permit|Boolean whether permit is required|`true`/`false`|
 |securityname|Security name|nil|
-
-Search by name using the following endpoint:
-
-`http://elitebgs.kodeblox.com/api/systems/name/<name>`
