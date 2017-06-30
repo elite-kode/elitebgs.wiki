@@ -32,7 +32,7 @@ There are no query parameters yet but you can search by commodity id using the f
 
 `http://elitebgs.kodeblox.com/api/eddb/v1/commodities/id/<commodity id>`
 
-### `http://elitebgs.kodeblox.com/api/factions` ###
+### `http://elitebgs.kodeblox.com/api/eddb/v1/factions` ###
 
 |Query Parameter|Description|Options|
 |---|---|---|
