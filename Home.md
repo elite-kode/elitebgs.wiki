@@ -57,7 +57,7 @@ There are no query parameters yet but you can search by commodity id using the f
 |powerstatename|Comma separated state of power|nil|
 |permit|Boolean whether permit is required|`true`/`false`|
 |securityname|Security name|nil|
-|factioname|Name of faction in system|nil|
+|factionname|Name of faction in system|nil|
 |presencetype|Presence type of faction|Optional but does not have any effect if used by itself|
 
 ### `http://elitebgs.kodeblox.com/api/eddb/v1/stations` ###
