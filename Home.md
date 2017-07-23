@@ -8,6 +8,8 @@ All endpoints support compound querying, i.e. you can put as many parameters as 
 
 ### `http://elitebgs.kodeblox.com/api/eddb/v1/bodies` ###
 
+This endpoint supports pagination. All queries will return only 10 results. To get more results one needs to add an extra parameter `idnext`, the value being the `_id` of the last result object of the previous query.
+
 |Query Parameter|Description|Options|
 |---|---|---|
 |name|Body name|nil|
