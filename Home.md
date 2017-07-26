@@ -12,6 +12,7 @@ This endpoint supports pagination. All queries will return only 10 results. To g
 
 |Query Parameter|Description|Options|
 |---|---|---|
+|eddbid|EDDB ID|nil|
 |name|Body name|nil|
 |materials|Comma separated material names|nil|
 |systemname|System name|nil|
@@ -38,6 +39,7 @@ There are no query parameters yet but you can search by commodity id using the f
 
 |Query Parameter|Description|Options|
 |---|---|---|
+|eddbid|EDDB ID|nil|
 |name|Faction name|nil|
 |allegiancename|Allegiance name|nil|
 |governmentname|Government name|nil|
@@ -50,6 +52,7 @@ There are no query parameters yet but you can search by commodity id using the f
 
 |Query Parameter|Description|Options|
 |---|---|---|
+|eddbid|EDDB ID|nil|
 |name|System name|nil|
 |allegiancename|Allegiance name|nil|
 |governmentname|Government name|nil|
@@ -66,6 +69,7 @@ There are no query parameters yet but you can search by commodity id using the f
 
 |Query Parameter|Description|Options|
 |---|---|---|
+|eddbid|EDDB ID|nil|
 |name|Station name|nil|
 |ships|Comma separated ship names|nil|
 |moduleid|Comma separated module ids|[Module Id reference](https://eddb.io/archive/v5/modules.json)
@@ -87,6 +91,7 @@ There are no query parameters yet but you can search by commodity id using the f
 
 |Query Parameter|Description|Options|
 |---|---|---|
+|eddbid|EDDB ID|nil|
 |name|System name|nil|
 |allegiancename|Allegiance name|nil|
 |governmentname|Government name|nil|
